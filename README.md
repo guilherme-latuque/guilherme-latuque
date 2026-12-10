@@ -74,7 +74,7 @@ Todos os projetos usam **dados 100% fictícios**, gerados para reproduzir cenár
 
 | Projeto | O que mostra | Stack | Status |
 |---|---|---|:---:|
-| 🏥 **Base hospitalar fictícia** | Modelo relacional de pacientes, atendimentos e leitos com ~336 mil atendimentos gerados de forma reprodutível | PostgreSQL · Python · Docker | ✅ Pronto |
+| 🏥 **[Base hospitalar fictícia](https://github.com/guilherme-latuque/hospital-dados-sinteticos)** | Modelo relacional de pacientes, atendimentos e leitos com ~336 mil atendimentos gerados de forma reprodutível | PostgreSQL · Python · Docker | ✅ Pronto |
 | ⚡ **SQL avançado e tuning** | Consultas analíticas com window functions e casos de otimização com plano de execução antes e depois | PostgreSQL · SQL | 🚧 Em construção |
 | 🔄 **Pipeline ETL para DW** | Carga incremental da base operacional para um Data Warehouse em modelo estrela | Apache Hop · PostgreSQL | 🗓️ Planejado |
 | 📊 **Dashboard hospitalar** | Indicadores de ocupação, permanência e produção sobre o DW | Power BI · DAX | 🗓️ Planejado |
