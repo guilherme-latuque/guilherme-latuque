@@ -86,9 +86,6 @@ Todos os projetos usam **dados 100% fictícios**, gerados para reproduzir cenár
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=guilherme-latuque&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilherme-latuque&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
-
 <img src="https://streak-stats.demolab.com?user=guilherme-latuque&theme=tokyonight&hide_border=true&locale=pt_BR" />
 
 </div>
